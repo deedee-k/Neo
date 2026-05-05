@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Neo Malebogo Gower Payroll System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+    
+<body>
+
+<header>
+    <h1>Neo Malebogo Gower Payroll </h1>
+    <p>Professional Payroll Management System</p>
+</header>
+
+    <nav>
+        <a href="#home">Dashboard</a>
+        <a href="#services">Services</a>
+        <a href="#calculater">Payroll Calculator</a>
+        <a href="employees">Employees</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    
+<!--HOME-->  
+<section id="Home">
+    <h2>Dashboard</h2>
+    <p>Welcome. This System manages Payroll, employees, and salaries Calculations efficiently.</p>
+</section>
+
+<!--SERVICES-->
+<section id="Services">
+    <h2>Our Services</h2>
+
+    <div class="card">Salary Processing</div>
+    <div class="card">Tax Calculation</div>
+    <div class="card">Employee Records</div>
+    <div class="card">Payroll reports</div>
+</section>
+
+<!--CALCULATOR-->
+<section id="Calculator">
+    <h2>Payroll Calculator</h2>
+
+    <input type="number" id="Salary" placeholder="Enter Basic Salary">
+
+    <button onclick="calculateSalary()">Calculate Payroll</button>
+
+    <p id="result"></p>
+</section>
+
+<!--EMPLOYEE(FIXED - NO FILE ERROR)-->
+<section id="employee">
+    <h2>Employee Management</h2>
+
+    <input type="text" id="empName" placeholder="Employee Name">
+    <input type="text" id="empId" placeholder="Employee ID">
+
+    <button onclick="addEMPloyee()">Add Employee</button>>
+
+    <ul id="empList"></ul>
+</section>
+
+<!--CONTACT-->
+<section id="Contact">
+    <h2>Contact System Owner</h2>
+    <p>Email: neogower@gmail.com</p>
+    <p>Phone: +26772526535</p>
+</section>
+
+<footer>
+    <p> 2026 Neo Malebogo Gower Payroll System</p>
+</footer>
+
+<script src="script.js"></script>
+
+    </body>
+</html>
